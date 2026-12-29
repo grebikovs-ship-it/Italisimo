@@ -36,7 +36,7 @@ export const restaurant = {
   averageCheck: "20–45 €",
   hours: {
     daily: "12:00–23:00",
-    confirmed: false,
+    confirmed: true,
   },
   bookingConfirmed: false,
   images: {

@@ -94,16 +94,9 @@ export function LocationCard() {
             <div>
               <dt className="text-gold">{t(ui.contacts.hours, locale)}</dt>
               <dd className="mt-1">
-                {restaurant.hours.confirmed ? (
-                  <>
-                    {t(ui.contacts.daily, locale)} {restaurant.hours.daily}
-                    <span className="mt-1 block text-ink/60">
-                      {t(restaurant.hoursNote, locale)}
-                    </span>
-                  </>
-                ) : (
-                  t(ui.contacts.hoursPending, locale)
-                )}
+                {restaurant.hours.confirmed
+                  ? `${t(ui.contacts.daily, locale)}: ${restaurant.hours.daily}`
+                  : t(ui.contacts.hoursPending, locale)}
               </dd>
             </div>
           </dl>

@@ -31,12 +31,9 @@ export function Footer() {
           </p>
           <p>
             {restaurant.hours.confirmed
-              ? `${t(ui.contacts.daily, locale)} ${restaurant.hours.daily}`
+              ? `${t(ui.contacts.daily, locale)}: ${restaurant.hours.daily}`
               : t(ui.contacts.hoursPending, locale)}
           </p>
-          {restaurant.hours.confirmed ? (
-            <p className="text-ink/60">{t(restaurant.hoursNote, locale)}</p>
-          ) : null}
         </div>
         <div className="flex flex-col gap-3 text-sm">
           <Link href="/menu" className="hover:text-accent">
